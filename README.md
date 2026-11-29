@@ -198,7 +198,7 @@ A plugin bundles remote MCP servers and skills. Installing one makes its skills 
 
 | Plugin | Connects with | What it does |
 | --- | --- | --- |
-| Atlassian | OAuth | Work with Jira issues and Confluence pages |
+| Atlassian | OAuth | Work with Jira issues, Confluence pages and Bitbucket pull requests |
 | Basecamp | OAuth | Read and update Basecamp projects, to-dos, messages and schedules |
 | ClickUp | OAuth | Discover ClickUp workspaces and lists; read, create and update tasks |
 | Enterpret | OAuth | Get answers from unified feedback of your customers |

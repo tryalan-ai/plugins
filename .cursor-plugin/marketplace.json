@@ -18,7 +18,7 @@
     {
       "name": "atlassian",
       "source": "plugins/atlassian",
-      "description": "Work with Jira issues and Confluence pages."
+      "description": "Work with Jira issues, Confluence pages and Bitbucket pull requests."
     },
     {
       "name": "sentry",

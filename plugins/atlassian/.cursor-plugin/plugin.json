@@ -1,8 +1,8 @@
 {
   "name": "atlassian",
   "displayName": "Atlassian",
-  "version": "1.0.0",
-  "description": "Work with Jira issues and Confluence pages.",
+  "version": "1.0.1",
+  "description": "Work with Jira issues, Confluence pages and Bitbucket pull requests.",
   "author": {
     "name": "Alan"
   },
@@ -13,6 +13,8 @@
   "keywords": [
     "jira",
     "confluence",
+    "bitbucket",
+    "pull-requests",
     "issues"
   ],
   "logo": "assets/logo.png",
