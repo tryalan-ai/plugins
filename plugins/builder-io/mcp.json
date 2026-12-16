@@ -2,7 +2,7 @@
   "mcpServers": {
     "builder-io": {
       "type": "http",
-      "url": "https://mcp.builder.io/mcp/"
+      "url": "https://mcp.builder.io/mcp/publish"
     }
   }
 }
