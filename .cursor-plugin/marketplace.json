@@ -641,6 +641,11 @@
       "description": "Search and create Voicenotes recordings, transcripts and notes."
     },
     {
+      "name": "wisprflow",
+      "source": "plugins/wisprflow",
+      "description": "Search Wispr Flow meeting notes, transcripts, summaries and action items."
+    },
+    {
       "name": "plaud",
       "source": "plugins/plaud",
       "description": "Search Plaud recordings, transcripts and summaries."
