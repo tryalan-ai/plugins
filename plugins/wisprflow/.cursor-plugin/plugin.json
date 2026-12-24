@@ -1,0 +1,21 @@
+{
+  "name": "wisprflow",
+  "displayName": "Wispr Flow",
+  "version": "1.0.0",
+  "description": "Search Wispr Flow meeting notes, transcripts, summaries and action items.",
+  "author": {
+    "name": "Alan"
+  },
+  "homepage": "https://wisprflow.ai",
+  "repository": "https://github.com/tryalan-ai/plugins",
+  "license": "MIT",
+  "category": "knowledge-and-notes",
+  "keywords": [
+    "meetings",
+    "meeting-notes",
+    "transcripts",
+    "notes"
+  ],
+  "logo": "assets/logo.png",
+  "mcpServers": "./mcp.json"
+}
